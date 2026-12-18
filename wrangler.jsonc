@@ -6,6 +6,6 @@
   "compatibility_flags": ["nodejs_compat"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "images": { "binding": "IMAGES" },
-  "workers_dev": true,
+  "workers_dev": false,
   "env": { "preview": { "workers_dev": true } }
 }
